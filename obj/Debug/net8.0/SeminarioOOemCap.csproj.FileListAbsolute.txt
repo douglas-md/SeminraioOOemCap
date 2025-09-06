@@ -1,0 +1,14 @@
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\bin\Debug\net8.0\SeminarioOOemCap.exe
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\bin\Debug\net8.0\SeminarioOOemCap.deps.json
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\bin\Debug\net8.0\SeminarioOOemCap.runtimeconfig.json
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\bin\Debug\net8.0\SeminarioOOemCap.dll
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\bin\Debug\net8.0\SeminarioOOemCap.pdb
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.AssemblyInfoInputs.cache
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.AssemblyInfo.cs
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.csproj.CoreCompileInputs.cache
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.dll
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\refint\SeminarioOOemCap.dll
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.pdb
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\SeminarioOOemCap.genruntimeconfig.cache
+C:\Users\realt\Documents\UTFPR - CC\3 - PERIODO\SeminarioOOemCap\obj\Debug\net8.0\ref\SeminarioOOemCap.dll
